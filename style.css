@@ -32,3 +32,18 @@ section > p { max-width: 900px; }
 .fecha { display: block; font-size: .8rem; color: #1e5a8c; letter-spacing: 1px; margin: 2px 0 8px; }
 .item ul { margin: 0; padding-left: 18px; font-size: .9rem; }
 .item li { margin-bottom: 6px; }
+
+.perfil .nombre { font-size: 1.5rem; margin: 0; }
+.perfil .ubicacion { font-size: 1.2rem; margin: 4px 0 20px; }
+.contacto-box { background: #0a192f; color: #fff; padding: 16px 24px; max-width: 640px; margin-bottom: 28px; border-left: 4px solid #5ab4ff; }
+.contacto-box h2 { margin: 0 0 10px; font-size: 1.1rem; text-transform: uppercase; }
+.contacto-box ul { list-style: none; margin: 0; padding: 0; }
+.contacto-box li { margin: 8px 0; }
+.contacto-box a { color: #fff; text-decoration: none; }
+.contacto-box a:hover { color: #78c8ff; }
+.ico { display: inline-block; width: 28px; font-weight: 700; color: #78c8ff; }
+.sub { text-transform: uppercase; letter-spacing: 1px; color: #12345e; margin: 24px 0 10px; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; max-width: 640px; }
+.tools span { display: flex; align-items: center; gap: 10px; }
+.tools b { border: 2px solid #12345e; border-radius: 6px; padding: 1px 6px; font-size: .8rem; color: #12345e; }
+.lista { margin: 0; }
