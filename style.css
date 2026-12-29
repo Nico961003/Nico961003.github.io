@@ -18,3 +18,9 @@ h2 { letter-spacing: 2px; }
   background: linear-gradient(135deg, #ffd9ec, #d9e8ff, #d9ffe9); font-weight: 600;
 }
 footer { text-align: center; padding: 24px; font-size: .85rem; color: #777; }
+
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
+.skills > div { border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; background: linear-gradient(135deg, #fff, #f6f1ff); }
+.skills h3 { margin: 0 0 6px; font-size: .95rem; }
+.skills p { margin: 0; font-size: .85rem; }
+section > p { max-width: 900px; }
