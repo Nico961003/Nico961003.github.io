@@ -24,3 +24,11 @@ footer { text-align: center; padding: 24px; font-size: .85rem; color: #777; }
 .skills h3 { margin: 0 0 6px; font-size: .95rem; }
 .skills p { margin: 0; font-size: .85rem; }
 section > p { max-width: 900px; }
+
+.timeline { border-left: 2px solid #5ab4ff; padding-left: 24px; margin-top: 16px; max-width: 900px; }
+.item { margin-bottom: 28px; position: relative; }
+.item::before { content: ''; position: absolute; left: -31px; top: 8px; width: 12px; height: 12px; border-radius: 50%; background: #1e5a8c; border: 2px solid #5ab4ff; }
+.item h3 { margin: 0; color: #12345e; }
+.fecha { display: block; font-size: .8rem; color: #1e5a8c; letter-spacing: 1px; margin: 2px 0 8px; }
+.item ul { margin: 0; padding-left: 18px; font-size: .9rem; }
+.item li { margin-bottom: 6px; }
