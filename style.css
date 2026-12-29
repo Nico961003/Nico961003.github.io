@@ -13,7 +13,7 @@ h2 { letter-spacing: 2px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
 .card { text-decoration: none; color: inherit; border: 1px solid #eee; border-radius: 12px; padding: 12px; transition: box-shadow .2s, transform .2s; }
 .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.1); transform: translateY(-3px); }
-.thumb {
+.thumb { width: 100%; object-fit: cover; display: block;
   height: 150px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
   background: linear-gradient(135deg, #ffd9ec, #d9e8ff, #d9ffe9); font-weight: 600;
 }
