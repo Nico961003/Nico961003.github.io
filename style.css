@@ -1,13 +1,13 @@
 body { margin: 0; font-family: 'Montserrat', sans-serif; color: #222; line-height: 1.6; }
-a { color: #6a5acd; }
+a { color: #1e5a8c; }
 .hero {
   min-height: 60vh; display: flex; align-items: center; gap: 24px; padding: 0 10%;
-  background: linear-gradient(135deg, #fff 0%, #ffd9ec 40%, #d9e8ff 70%, #d9ffe9 100%);
+  background: linear-gradient(135deg, #0a192f 0%, #12345e 50%, #1e5a8c 80%, #143c64 100%); color: #fff;
 }
-.linea { width: 2px; height: 140px; background: #333; }
+.linea { width: 2px; height: 140px; background: #5ab4ff; }
 .hero small { letter-spacing: 2px; text-transform: uppercase; font-size: .75rem; }
 .hero h1 { margin: 4px 0; letter-spacing: 4px; font-size: clamp(2rem, 6vw, 3.5rem); }
-.firma { font-family: 'Great Vibes', cursive; font-size: clamp(2.5rem, 7vw, 4rem); margin: 0; }
+.firma { color: #78c8ff; font-family: 'Great Vibes', cursive; font-size: clamp(2.5rem, 7vw, 4rem); margin: 0; }
 section { padding: 48px 10%; }
 h2 { letter-spacing: 2px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
@@ -15,12 +15,12 @@ h2 { letter-spacing: 2px; }
 .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.1); transform: translateY(-3px); }
 .thumb { width: 100%; object-fit: cover; display: block;
   height: 150px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, #ffd9ec, #d9e8ff, #d9ffe9); font-weight: 600;
+  background: linear-gradient(135deg, #0a192f, #1e5a8c); color: #fff; font-weight: 600;
 }
 footer { text-align: center; padding: 24px; font-size: .85rem; color: #777; }
 
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0; }
-.skills > div { border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; background: linear-gradient(135deg, #fff, #f6f1ff); }
+.skills > div { border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; background: linear-gradient(135deg, #fff, #eef5fc); }
 .skills h3 { margin: 0 0 6px; font-size: .95rem; }
 .skills p { margin: 0; font-size: .85rem; }
 section > p { max-width: 900px; }
